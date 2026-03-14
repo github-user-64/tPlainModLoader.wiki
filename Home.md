@@ -1,1 +1,1 @@
-Welcome to the tPlainModLoader wiki!
+[使用加载器](https://github.com/github-user-64/tPlainModLoader/wiki/%E4%BD%BF%E7%94%A8)
